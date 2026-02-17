@@ -1,0 +1,38 @@
+{
+  "folders": [
+    {
+      "name": "YC NAS Projects",
+      "path": "/Volumes/YC/development/projects"
+    },
+    {
+      "name": "Local Projects",
+      "path": "~/YC-Dev/projects"
+    }
+  ],
+  "settings": {
+    "git.defaultCloneDirectory": "/Volumes/YC/development/projects",
+    "terminal.integrated.cwd": "/Volumes/YC/development/projects",
+    "files.watcherExclude": {
+      "**/node_modules/**": true,
+      "**/.git/objects/**": true,
+      "**/.git/subtree-cache/**": true,
+      "**/dist/**": true,
+      "**/.next/**": true
+    },
+    "search.exclude": {
+      "**/node_modules": true,
+      "**/dist": true,
+      "**/.next": true
+    }
+  },
+  "extensions": {
+    "recommendations": [
+      "ms-vscode-remote.remote-ssh",
+      "ms-vscode.vscode-typescript-next",
+      "bradlc.vscode-tailwindcss",
+      "esbenp.prettier-vscode",
+      "ms-vscode.vscode-json",
+      "ms-vscode-remote.remote-containers"
+    ]
+  }
+}
